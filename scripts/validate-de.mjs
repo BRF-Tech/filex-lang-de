@@ -224,6 +224,9 @@ const IDENTICAL_OK = new Set([
   'appPlugins.wizard.manifest', // Manifest (filex-app.json) — the German term is the same
   'login.realm', // Realm: the concept's name, kept as German Keycloak and Kerberos docs keep it (v0.50.0)
   'tenants.fields.realm', // the same Realm, as a field and a column on the Tenants pages (v0.50.0)
+  // the transfer rate of uploads and copies (v0.63.0): "/s" is the unit symbol in every language
+  'opc.rate', // {size}/s
+  'pendingOps.rate', // {size}/s
 ]);
 function identicalAllowed(key, en) {
   if (IDENTICAL_OK.has(key)) return true;
