@@ -5870,6 +5870,8 @@
       "server.public.pin_wrong": "Falsche PIN - versuchen Sie es erneut.",
       "server.public.request_full": "Alle angeforderten Dateien sind eingegangen",
       "server.public.served_by": "Bereitgestellt von {name}",
+      "server.public.shell_nojs": "Ohne JavaScript öffnet sich dieser Link als einfache Seite: {link}.",
+      "server.public.shell_nojs_link": "einfache Seite öffnen",
       "server.public.signing_in": "Anmeldung läuft…",
       "server.public.sso_done_body": "Sie sind bei filex angemeldet. Sie können dieses Fenster schließen.",
       "server.public.sso_done_title": "Angemeldet",
