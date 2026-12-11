@@ -85,7 +85,7 @@
   "access.ui.not_shared_with_anyone_yet": "Noch mit niemandem geteilt.",
   "access.ui.other_links": "Andere Links",
   "access.ui.people_with_access": "Wer Zugriff hat",
-  "access.ui.pin_once_hint": "Diese PIN wird nur einmal angezeigt. Speichern Sie sie jetzt, sie kann nicht erneut angezeigt werden.",
+  "access.ui.pin_once_hint": "Dieser Dialog zeigt die PIN nur einmal an. Speichern Sie sie jetzt.",
   "access.ui.protect_with_a_pin": "Mit PIN schützen",
   "access.ui.rbac_off_here": "Die Zugriffskontrolle pro Element ist auf diesem Speicher aus - alle öffnen ihn gemäß ihrer Rolle, deshalb würden hier hinzugefügte Personen nichts ändern. Schalten Sie sie im Adminbereich unter „Speicher“ ein (dieser Speicher → Zugriffskontrolle pro Element).",
   "access.ui.recipient_lang": "Sprache des Empfängers",
