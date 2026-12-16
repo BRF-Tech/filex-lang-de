@@ -1,22 +1,22 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : /home/coder/filex-lang-de/catalogue (filex 0.68.2) — 7885 strings (1668 of them the server's: emails, public pages, notifications)
+  catalogue : /var/lib/filex-langpacks/filex-lang-de/catalogue (filex 0.69.0+316f936d) — 7960 strings (1697 of them the server's: emails, public pages, notifications)
   syntax    : built-in checker (vue-i18n parser not installed)
   pack      : filex-app.json (filex-app.json)
 
-[de] 100% translated — 7885 of 7885 strings; the other 0 show in English
-  271 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
+[de] 100% translated — 7960 of 7960 strings; the other 0 show in English
+  273 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   18 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex German pack check (validate-de)
-  catalogue      : catalogue (filex 0.68.2)
-                   admin table     3998 strings (vue-i18n)
-                   explorer table  2451 strings (plain {var})
-                   server table    1668 strings (mails, public pages, notifications)
-                   232 keys in both tables -> 7885 strings
+  catalogue      : catalogue (filex 0.69.0+316f936d)
+                   admin table     4026 strings (vue-i18n)
+                   explorer table  2469 strings (plain {var})
+                   server table    1697 strings (mails, public pages, notifications)
+                   232 keys in both tables -> 7960 strings
   plurals        : one, other — 4 extra form key(s) beyond the catalogue
-  pack           : translations/de.json  (7889 strings)
+  pack           : translations/de.json  (7964 strings)
   syntax check   : regex fallback (vue-i18n compiler not found — run `npm install`)
 
 Keys shared by both catalogues: 232 (one flat pack value serves both).
@@ -24,4 +24,4 @@ Keys shared by both catalogues: 232 (one flat pack value serves both).
 
 Errors  : 0 (none)
 Warnings: 1 (GLOSSARY=1)
-Consistency: 37 short English labels translated more than one way (see below)
+Consistency: 38 short English labels translated more than one way (see below)
