@@ -7354,6 +7354,7 @@
   "tools.thumbs.reason.failed": "Konnte nicht erzeugt werden",
   "tools.thumbs.reason.fell_back": "Von {generator} erzeugt, nachdem {first} es nicht konnte",
   "tools.thumbs.reason.no_engine": "Keine Engine kann diese Art von Datei darstellen",
+  "tools.thumbs.reason.no_glyphs": "Text in einem Schriftsystem, das die Schriftart der Vorschaubilder nicht darstellen kann (Chinesisch, Japanisch, Koreanisch, Arabisch, …)",
   "tools.thumbs.reason.no_handler": "Alle Erzeuger für diesen Typ sind ausgeschaltet (Standard-Apps)",
   "tools.thumbs.reason.no_tool.audio": "FFmpeg ist nicht installiert",
   "tools.thumbs.reason.no_tool.heic_codec": "Der HEVC-Decoder von libheif ist nicht installiert (libheif-plugin-libde265)",
