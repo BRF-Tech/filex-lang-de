@@ -5442,6 +5442,7 @@
   "server.error.reserved_any": "Dieser Name ist für filex selbst reserviert. Wählen Sie einen anderen Namen.",
   "server.error.reserved_name": "„{name}“ ist für filex selbst reserviert. Wählen Sie einen anderen Namen.",
   "server.error.restarted": "Der Server wurde neu gestartet, bevor dieser Vorgang abgeschlossen war. Starten Sie den Vorgang erneut.",
+  "server.error.restarted_partly": "Der Server wurde beendet, bevor alle Ergebnisse geschrieben waren. Bereits vorhanden: {files}. Wenn Sie den Vorgang erneut starten, werden diese ein zweites Mal geschrieben.",
   "server.error.root_link": "Ein ganzer Speicher wird nicht per Link geteilt. Geben Sie stattdessen Personen oder Gruppen Zugriff darauf (über „Zugriff“ des Speichers) oder teilen Sie einen Ordner darin.",
   "server.error.root_not_input": "Ein ganzer Speicher kann keiner App übergeben werden: Wählen Sie Dateien oder Ordner darin aus.",
   "server.error.route_base_taken": "Diese Adresse ist bereits an eine App vergeben.",
