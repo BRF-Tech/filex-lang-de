@@ -1,27 +1,27 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : /var/lib/filex-langpacks/filex-lang-de/catalogue (filex 0.74.1+10fc5715) — 8108 strings (1744 of them the server's: emails, public pages, notifications)
-  syntax    : built-in checker (vue-i18n parser not installed)
+  catalogue : G:\filex-lang-de\catalogue (filex 0.74.1+66da5fa3) — 8148 strings (1750 of them the server's: emails, public pages, notifications)
+  syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
-[de] 100% translated — 8108 of 8108 strings; the other 0 show in English
-  285 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
+[de] 100% translated — 8148 of 8148 strings; the other 0 show in English
+  286 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   18 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex German pack check (validate-de)
-  catalogue      : catalogue (filex 0.74.1+10fc5715)
+  catalogue      : catalogue (filex 0.74.1+66da5fa3)
                    admin table     4121 strings (vue-i18n)
-                   explorer table  2475 strings (plain {var})
-                   server table    1744 strings (mails, public pages, notifications)
-                   232 keys in both tables -> 8108 strings
+                   explorer table  2509 strings (plain {var})
+                   server table    1750 strings (mails, public pages, notifications)
+                   232 keys in both tables -> 8148 strings
   plurals        : one, other — 4 extra form key(s) beyond the catalogue
-  pack           : translations/de.json  (8112 strings)
-  syntax check   : regex fallback (vue-i18n compiler not found — run `npm install`)
+  pack           : translations\de.json  (8152 strings)
+  syntax check   : @intlify/message-compiler 9.14.5 (the parser vue-i18n uses)
 
 Keys shared by both catalogues: 232 (one flat pack value serves both).
   identical English in both: 232
 
 Errors  : 0 (none)
 Warnings: 1 (GLOSSARY=1)
-Consistency: 38 short English labels translated more than one way (see below)
+Consistency: 39 short English labels translated more than one way (see below)
