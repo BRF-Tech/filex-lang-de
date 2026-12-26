@@ -1,22 +1,22 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : G:\filex-lang-de\catalogue (filex 0.74.3+ad3e501f) — 9232 strings (1914 of them the server's: emails, public pages, notifications)
+  catalogue : G:\filex-lang-de\catalogue (filex 0.75.0+9aa19822) — 9247 strings (1923 of them the server's: emails, public pages, notifications)
   syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
-[de] 100% translated — 9232 of 9232 strings; the other 0 show in English
+[de] 100% translated — 9247 of 9247 strings; the other 0 show in English
   299 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server/mobile/desktop keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   30 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex German pack check (validate-de)
-  catalogue      : catalogue (filex 0.74.3+ad3e501f)
-                   admin table     4269 strings (vue-i18n)
+  catalogue      : catalogue (filex 0.75.0+9aa19822)
+                   admin table     4275 strings (vue-i18n)
                    explorer table  3282 strings (plain {var})
-                   server table    1914 strings (mails, public pages, notifications)
-                   233 keys in both tables -> 9232 strings
+                   server table    1923 strings (mails, public pages, notifications)
+                   233 keys in both tables -> 9247 strings
   plurals        : one, other — 5 extra form key(s) beyond the catalogue
-  pack           : translations\de.json  (9237 strings)
+  pack           : translations\de.json  (9252 strings)
   syntax check   : @intlify/message-compiler 9.14.5 (the parser vue-i18n uses)
 
 Keys shared by both catalogues: 233 (one flat pack value serves both).
