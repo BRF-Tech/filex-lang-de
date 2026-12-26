@@ -1,16 +1,16 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : G:\filex-lang-de\catalogue (filex 0.74.3+8aeb61c7) — 9232 strings (1914 of them the server's: emails, public pages, notifications)
+  catalogue : G:\filex-lang-de\catalogue (filex 0.74.3+ad3e501f) — 9232 strings (1914 of them the server's: emails, public pages, notifications)
   syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
 [de] 100% translated — 9232 of 9232 strings; the other 0 show in English
   299 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
-  plural categories: one, other — explorer/server keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
+  plural categories: one, other — explorer/server/mobile/desktop keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   30 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex German pack check (validate-de)
-  catalogue      : catalogue (filex 0.74.3+8aeb61c7)
+  catalogue      : catalogue (filex 0.74.3+ad3e501f)
                    admin table     4269 strings (vue-i18n)
                    explorer table  3282 strings (plain {var})
                    server table    1914 strings (mails, public pages, notifications)
