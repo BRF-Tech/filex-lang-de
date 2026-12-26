@@ -83,11 +83,12 @@ const coreEn = {};
 // replaced verbatim, no vue-i18n literals), so it is checked as core. Left out
 // of this list, this script could not run against the v0.43.0 catalogue at all
 // ("catalogue context has no table for server.account.email_invalid").
+// `desktop` and `mobile` - the apps' own screens - use the same plain grammar.
 for (const [k, en] of Object.entries(catEn)) {
   const table = catCtx.keys?.[k]?.in;
   if (table === 'admin' || table === 'both') webEn[k] = en;
-  if (table === 'explorer' || table === 'both' || table === 'server') coreEn[k] = en;
-  if (!['admin', 'explorer', 'both', 'server'].includes(table)) die(`catalogue context has no table for ${k}`);
+  if (['explorer', 'both', 'server', 'desktop', 'mobile'].includes(table)) coreEn[k] = en;
+  if (!['admin', 'explorer', 'both', 'server', 'desktop', 'mobile'].includes(table)) die(`catalogue context has no table for ${k}`);
 }
 const LANG = 'de';
 const CATS = pluralCategories(LANG);
@@ -96,7 +97,7 @@ function pluralBase(key) {
   const f = formOf(key);
   if (!f || !(f.base in catEn) || !catCtx.keys?.[f.base]?.plural) return null;
   const table = catCtx.keys[f.base].in;
-  if (table !== 'explorer' && table !== 'both' && table !== 'server') return null;
+  if (!['explorer', 'both', 'server', 'desktop', 'mobile'].includes(table)) return null;
   return f;
 }
 
@@ -229,6 +230,9 @@ const IDENTICAL_OK = new Set([
   'pendingOps.rate', // {size}/s
   // the label of the colour picker's hex field (v0.66.0): HEX names the notation in every language
   'conn.form.lookHex', // HEX
+  'desktop.window.set.limit_mb', // {n} MB/s, the same unit symbol
+  'mobile.serverPlaceholder', // sample host name (files.example.com)
+  'aiSearchAdmin.index.title', // Index: the German word is the same
 ]);
 function identicalAllowed(key, en) {
   if (IDENTICAL_OK.has(key)) return true;
