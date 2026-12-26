@@ -1639,7 +1639,7 @@
   "conn.guide.webdav.mac.s1": "Wählen Sie im Finder „Gehe zu“ → „Mit Server verbinden …“ (⌘K).",
   "conn.guide.webdav.mac.s2": "Geben Sie {url} ein und stellen Sie die Verbindung her.",
   "conn.guide.webdav.mac.s3": "Melden Sie sich mit dem oben genannten Benutzernamen und Passwort an.",
-  "conn.guide.webdav.note.delete": "Ein Löschen über WebDAV ist endgültig. Die Weboberfläche verschiebt Dateien in den filex-Papierkorb; ein Löschen im Client entfernt das Objekt direkt aus dem zugrunde liegenden Speicher.",
+  "conn.guide.webdav.note.delete": "Gelöschtes landet wie überall sonst im filex-Papierkorb und lässt sich wiederherstellen, bis die Aufbewahrungsrichtlinie es endgültig entfernt.",
   "conn.guide.webdav.note.http": "Dieser Server ist über unverschlüsseltes http:// erreichbar. Windows sendet Ihre Anmeldedaten dann gar nicht, und jeder andere Client überträgt Ihr Passwort im Klartext. Betreiben Sie filex hinter TLS, bevor Sie es einbinden.",
   "conn.guide.webdav.note.locks": "Sperren liegen im Arbeitsspeicher des Servers, überstehen also keinen Neustart und werden nicht zwischen Replikaten geteilt. Sie existieren, um Windows und Office zufriedenzustellen, nicht um gleichzeitige Bearbeitungen zu regeln.",
   "conn.guide.webdav.note.permissions": "Sie sehen genau das, was Sie auch in der Weboberfläche sehen. Der Stammordner listet nur die Speicher auf, die Sie öffnen dürfen, und ein Pfad außerhalb Ihrer Berechtigungen antwortet mit 404 statt 403 - so verrät die Ordnerstruktur nie, was existiert.",
