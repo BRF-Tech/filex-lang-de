@@ -24,4 +24,4 @@ Keys shared by both catalogues: 237 (one flat pack value serves both).
 
 Errors  : 0 (none)
 Warnings: 1 (GLOSSARY=1)
-Consistency: 59 short English labels translated more than one way (see below)
+Consistency: 56 short English labels translated more than one way (see below)
