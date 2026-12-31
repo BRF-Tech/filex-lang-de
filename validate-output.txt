@@ -1,22 +1,22 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : G:\filex-lang-de\catalogue (filex 0.76.1) — 10088 strings (2130 of them the server's: emails, public pages, notifications)
+  catalogue : G:\filex-lang-de\catalogue (filex 0.76.1+000226db) — 10102 strings (2139 of them the server's: emails, public pages, notifications)
   syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
-[de] 100% translated — 10088 of 10088 strings; the other 0 show in English
+[de] 100% translated — 10102 of 10102 strings; the other 0 show in English
   311 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server/mobile/desktop keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   33 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex German pack check (validate-de)
-  catalogue      : catalogue (filex 0.76.1)
-                   admin table     4578 strings (vue-i18n)
-                   explorer table  3617 strings (plain {var})
-                   server table    2130 strings (mails, public pages, notifications)
-                   237 keys in both tables -> 10088 strings
+  catalogue      : catalogue (filex 0.76.1+000226db)
+                   admin table     4580 strings (vue-i18n)
+                   explorer table  3620 strings (plain {var})
+                   server table    2139 strings (mails, public pages, notifications)
+                   237 keys in both tables -> 10102 strings
   plurals        : one, other — 13 extra form key(s) beyond the catalogue
-  pack           : translations\de.json  (10101 strings)
+  pack           : translations\de.json  (10115 strings)
   syntax check   : @intlify/message-compiler 9.14.5 (the parser vue-i18n uses)
 
 Keys shared by both catalogues: 237 (one flat pack value serves both).
